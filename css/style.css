@@ -10,55 +10,179 @@
 /******************************************
 /* LAYOUT
 /*******************************************/
+
 body{
   background: black;
   padding: 20px;
   min-height: 100vh;
 }
-header{
-  background: whitesmoke;
-  height: auto;
-  padding: 15px 20px;
-  margin: 0 0 5px 0;
-  width: fit-content;
 
+.apodDate, .apodExp, .aboutUsBio, .epicDate,
+.epicExp, .hubbleDate, .hubbleExp,
+.apolloDate, .apolloExp{
+  font-family: 'Roboto', 'Sans-serif';
+  font-weight: 400;
+  font-size: 16px;
+  margin: 20px auto;
 }
-header h1{
-  background: transparent;
-  padding: 0;
-  margin: 0;
-  font-size: 2rem;
-  color: black;
-}
-header img{
-  height: 100px;
-  width: 100px;
-}
+
 section{
   background: transparent;
   height: auto;
-  margin: 20px auto;
+  margin: 40px auto;
   max-width: 800px;
 }
-h1,h2,h3{
+
+h1,h2,h3,p{
   background: white;
   color: black;
   display: inline-block;
   padding: 4px 12px;
   margin: 4px 0;
+  border-radius: 8px;
 }
+
 .img-wrapper{
   background:white;
   padding: 10px;
   margin: 10px auto;
   display: block;
   width: fit-content;
+  border: 8px solid gray;
 }
-section img{
+
+.apodImg, .epicImg, .hubbleImg, .apolloImg{
   display: block;
   height: auto;
   width: 500px;
 }
+
+/******************************************
+/* HEADER
+/*******************************************/
+
+header{
+  background: whitesmoke;
+  height: 50px;
+  padding: 15px 20px;
+  margin: 0 0 5px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 8px;
+}
+
+header h1{
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  font-size: 2rem;
+  color: black;
+  border: none;
+}
+
+header img{
+  height: 50px;
+  width: 50px;
+  
+}
+
+/******************************************
+/* NAV
+/*******************************************/
+
+.navMenu{
+  display: none;
+  flex-direction: column;
+  list-style: none;
+  padding: 0;
+}
+
+.navMenu.open{
+  display: flex;
+}
+
+.hamburger{
+  background: transparent;
+  border: 3px solid black;
+  border-radius: 8px;
+  color: black;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/******************************************
+/* ABOUT US SECTION
+/*******************************************/
+
+.aboutUs{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.aboutUsImg{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+}
+
+.aboutUsImg img{
+  height: 50%;
+  width: 100%;
+}
+
+.aboutUsImg .img-wrapper{
+  width: 30%;
+}
+
+/******************************************
+/* APOD SECTION
+/*******************************************/
+
+.apodSec{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/******************************************
+/* EPIC SECTION
+/*******************************************/
+
+.epicSec{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+} 
+
+/******************************************
+/* HUBBLE SECTION
+/*******************************************/
+
+.hubbleSec{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+/******************************************
+/* APOLLO SECTION
+/*******************************************/
+
+.apolloSec{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/******************************************
+/* EPIC SECTION
+/*******************************************/
+
+
 
 
 /******************************************
