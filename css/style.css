@@ -1,9 +1,5 @@
-/******************************************
-/* CSS
-/*******************************************/
-
 /* Box Model Hack */
-*{
+* {
   box-sizing: border-box;
 }
 
@@ -11,29 +7,19 @@
 /* LAYOUT
 /*******************************************/
 
-body{
+body {
   background: black;
   padding: 20px;
   min-height: 100vh;
 }
 
-.apodDate, .apodExp, .aboutUsBio, .epicDate,
-.epicExp, .hubbleDate, .hubbleExp,
-.apolloDate, .apolloExp{
-  font-family: 'Roboto', 'Sans-serif';
-  font-weight: 400;
-  font-size: 16px;
-  margin: 20px auto;
-}
-
-section{
+section {
   background: transparent;
-  height: auto;
   margin: 40px auto;
   max-width: 800px;
 }
 
-h1,h2,h3,p{
+h1, h2, h3, p {
   background: white;
   color: black;
   display: inline-block;
@@ -42,8 +28,19 @@ h1,h2,h3,p{
   border-radius: 8px;
 }
 
-.img-wrapper{
-  background:white;
+.apodDate, .apodExp,
+.epicDate, .epicExp,
+.hubbleDate, .hubbleExp,
+.apolloDate, .apolloExp,
+.aboutUsBio {
+  font-family: 'Roboto', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  margin: 20px auto;
+}
+
+.img-wrapper {
+  background: white;
   padding: 10px;
   margin: 10px auto;
   display: block;
@@ -51,7 +48,7 @@ h1,h2,h3,p{
   border: 8px solid gray;
 }
 
-.apodImg, .epicImg, .hubbleImg, .apolloImg{
+.apodImg, .epicImg, .hubbleImg, .apolloImg {
   display: block;
   height: auto;
   width: 500px;
@@ -61,7 +58,7 @@ h1,h2,h3,p{
 /* HEADER
 /*******************************************/
 
-header{
+header, footer {
   background: whitesmoke;
   height: 50px;
   padding: 15px 20px;
@@ -72,7 +69,7 @@ header{
   border-radius: 8px;
 }
 
-header h1{
+header h1 {
   background: transparent;
   padding: 0;
   margin: 0;
@@ -81,28 +78,35 @@ header h1{
   border: none;
 }
 
-header img{
+header img,
+footer img {
   height: 50px;
   width: 50px;
-  
 }
 
 /******************************************
 /* NAV
 /*******************************************/
 
-.navMenu{
+.navMenu {
   display: none;
   flex-direction: column;
   list-style: none;
   padding: 0;
+  position: absolute;
+  z-index: 100;
 }
 
-.navMenu.open{
+.navMenu.open {
   display: flex;
 }
 
-.hamburger{
+.navMenu a {
+  color: whitesmoke;
+  text-decoration: underline;
+}
+
+.hamburger {
   background: transparent;
   border: 3px solid black;
   border-radius: 8px;
@@ -115,76 +119,66 @@ header img{
 /* ABOUT US SECTION
 /*******************************************/
 
-.aboutUs{
+.aboutUs {
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-.aboutUsImg{
+.aboutUsImg {
   display: flex;
   align-items: center;
   justify-content: space-around;
   width: 100%;
 }
 
-.aboutUsImg img{
+.aboutUsImg img {
   height: 50%;
   width: 100%;
 }
 
-.aboutUsImg .img-wrapper{
+.aboutUsImg .img-wrapper {
   width: 30%;
 }
 
 /******************************************
-/* APOD SECTION
+/* API SECTIONS
 /*******************************************/
 
-.apodSec{
+.apodSec,
+.epicSec,
+.hubbleSec,
+.apolloSec {
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
 /******************************************
-/* EPIC SECTION
+/* FOOTER
 /*******************************************/
 
-.epicSec{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-} 
-
-/******************************************
-/* HUBBLE SECTION
-/*******************************************/
-
-.hubbleSec{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+footer p {
+  background: none;
 }
 
-
-/******************************************
-/* APOLLO SECTION
-/*******************************************/
-
-.apolloSec{
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+footer a,
+footer li {
+  color: black;
+  list-style: none;
+  text-decoration: underline;
 }
-
-/******************************************
-/* EPIC SECTION
-/*******************************************/
-
-
-
 
 /******************************************
 /* ADDITIONAL STYLES
 /*******************************************/
+
+#starCanvas {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}

@@ -15,20 +15,21 @@
 		<link rel="stylesheet" href="css/style.css">
 	</head>
 	<body>
-		<header>
-			<img src="Sacramento-Astrology-Logo.png" alt="#">
+		<canvas id="starCanvas"></canvas>
+		<header id="home">
+			<img src="Sacramento-Astrology-Logo.png" alt="logo">
 			<h1>Sacramento Astronomy Group</h1>
 			<nav>
 				<button class="hamburger">&#9776;</button>
 				<ul class="navMenu">
-					<li><a href="#">Home</a></li>
-					<li><a href="#">About</a></li>
-					<li><a href="#">Pod</a></li>
-					<li><a href="#">Discoveries</a></li>
+					<li><a href="#home">Home</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#apod">Apod</a></li>
+					<li><a href="#more">More</a></li>
 				</ul>
 			</nav>
 		</header>
-		<section class="aboutUs">
+		<section class="aboutUs" id="about">
 			<h1>A brief history</h1>
 			<p class="aboutUsBio">Sacramento Astronomy Group was founded in 2010 by a collective of stargazers
 				 and space enthusiasts in the greater Sacramento area. 
@@ -48,7 +49,7 @@
 			</div>
 		</section>	
 		</section>
-		<section class = "apodSec">
+		<section class = "apodSec" id="apod">
 			<h1 class="apodName">Name</h1>
 			<h2 class="apodDate">date</h2>
 			<h3 class="apodExp">Description</h3>
@@ -56,7 +57,7 @@
 				<img class = "apodImg" src="" alt="">
 			</div>
 		</section>
-		<section class="epicSec">
+		<section class="epicSec" id="more">
 			<h2 class = "epic">Name</h2>
 			<h3 class = "epicDate">date</h3>
 			<h3 class ="epicExp">Description</h3>
@@ -81,7 +82,13 @@
 			</div>
 		</section>
 		<footer>
-
+			<img src="Sacramento-Astrology-Logo.png" alt="logo">
+			<p>&copy; 2026 Sacramento Astronomy Group. All rights reserved</p>
+			<nav>
+				<ul>
+					<li><a href="#home">Home</a></li>
+				</ul>
+			</nav>
 		</footer>
 
 		<script type="text/javascript" src="main.js"></script>
